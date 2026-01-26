@@ -10,7 +10,7 @@
 <p align="center"><b>"사용자 경험(UX)과 안정적인 백엔드 구조를 연결합니다"</b></p>
 
 <div align="center">
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:sangdyjjang@naver.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/DUChae">
