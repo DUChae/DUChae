@@ -1,91 +1,55 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&section=header&fontAlign=50&animation=fadeIn&stroke=00ff00&strokeWidth=2&text=Jihoon%20Chae" width="100%" />
-</div>
+<p align="center">
+  <img src="assets/banner.svg" alt="DU — Product Engineer. From the screen through the API to the deploy, in one pass." width="100%">
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D2FF&center=true&vCenter=true&width=435&lines=Full-stack+Developer;UX+Focused+Engineer;Continuous+Learner" alt="Typing SVG" />
-</div>
-
-<h2 align="center">🚀 Building Scalable Frontend & Seamless UX</h2>
-<p align="center"><b>"사용자 경험(UX)과 안정적인 백엔드 구조를 연결합니다"</b></p>
-
-<div align="center">
-  <a href="mailto:sangdyjjang@naver.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/DUChae">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://blog-bvb.pages.dev"><img src="https://img.shields.io/badge/DU.dev-143%20posts-18181b?style=flat-square&labelColor=09090b&logo=astro&logoColor=e3a62a" alt="DU.dev — 143 posts"></a>
+  <a href="mailto:sangdyjjang98@gmail.com"><img src="https://img.shields.io/badge/Gmail-sangdyjjang98%40gmail.com-18181b?style=flat-square&labelColor=09090b&logo=gmail&logoColor=e3a62a" alt="Gmail — sangdyjjang98@gmail.com"></a>
+  <a href="https://github.com/DUChae"><img src="https://img.shields.io/badge/GitHub-DUChae-18181b?style=flat-square&labelColor=09090b&logo=github&logoColor=e3a62a" alt="GitHub — DUChae"></a>
+</p>
 
 <br>
 
-<h3 align="center">✨ Tech Stack ✨</h3>
+I build products end to end: the interface people touch, the API behind it, the agents that take the boring parts, and the deploy that puts it live. Then I write down how it went — including what broke.
 
-<div align="center">
-  <b>Languages</b><br>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <br><br>
+## What I do
 
-  <b>Frontend</b><br>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=white">
-  <br><br>
+- **Product engineering** — take a rough idea to a shipped, measured product, and own the trade-offs on the way.
+- **Frontend architecture** — typed, fast, accessible UI in React, Next.js, and Astro; components and tokens that survive the next ten screens.
+- **AI agent workflows** — agent pipelines and internal tools that quietly remove manual work from a team's day.
 
-  <b>Backend</b><br>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
-  <br><br>
+## Stack
 
-  <b>Database & Auth</b><br>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white">
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white">
-</div>
+**Core & frontend**
 
-<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&labelColor=09090b&logo=typescript&logoColor=e3a62a)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&labelColor=09090b&logo=javascript&logoColor=e3a62a)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&labelColor=09090b&logo=react&logoColor=e3a62a)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&labelColor=09090b&logo=nextdotjs&logoColor=e3a62a)
+![Astro](https://img.shields.io/badge/Astro-18181b?style=flat-square&labelColor=09090b&logo=astro&logoColor=e3a62a)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square&labelColor=09090b&logo=tailwindcss&logoColor=e3a62a)
 
-<h3 align="center">💬 About My Philosophy</h3>
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td width="33%" align="center"><b>Clean Code</b></td>
-      <td width="33%" align="center"><b>Scalability</b></td>
-      <td width="33%" align="center"><b>User Centric</b></td>
-    </tr>
-    <tr>
-      <td align="center">읽기 좋은 코드가<br>지속 가능한 서비스를 만듭니다</td>
-      <td align="center">성능 최적화와<br>확장성 있는 설계를 지향합니다</td>
-      <td align="center">사용자의 입장에서 생각하고<br>불편함을 기술로 해결하는 데 집중합니다</td>
-    </tr>
-  </table>
-</div>
+**Backend & infra**
 
-<br>
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&labelColor=09090b&logo=nodedotjs&logoColor=e3a62a)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-18181b?style=flat-square&labelColor=09090b&logo=springboot&logoColor=e3a62a)
+![Cloudflare](https://img.shields.io/badge/Cloudflare%20Workers%20·%20Pages-18181b?style=flat-square&labelColor=09090b&logo=cloudflare&logoColor=e3a62a)
+![MySQL](https://img.shields.io/badge/MySQL-18181b?style=flat-square&labelColor=09090b&logo=mysql&logoColor=e3a62a)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181b?style=flat-square&labelColor=09090b&logo=mongodb&logoColor=e3a62a)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square&labelColor=09090b&logo=githubactions&logoColor=e3a62a)
 
-<h3 align="center">📚 Learning & Environment</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/Clean%20Code-000000?style=for-the-badge&logo=bookstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/Architecture-FF4154?style=for-the-badge&logo=docsdotrs&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI/CD-FFB000?style=for-the-badge&logo=githubactions&logoColor=white" />
-</div>
-<div align="center" style="margin-top: 10px;">
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" />
-  <img src="https://img.shields.io/badge/VSCode-2C2C32?style=flat-square&logo=visual-studio-code&logoColor=22ABF3" />
-  <img src="https://img.shields.io/badge/Notion-F3F3F3?style=flat-square&logo=notion&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</div>
+## Selected projects
 
-<br>
+| Project | What it is |
+| :--- | :--- |
+| [**DU.dev**](https://github.com/DUChae/blog) · [live](https://blog-bvb.pages.dev) | Astro 5 tech blog. Posts are written in a private Obsidian vault, picked out by a `publish` flag, synced by GitHub Actions, and deployed on Cloudflare Pages. 143 posts, 14 series. |
+| [**AI-Tools-Dashboard**](https://github.com/DUChae/AI-Tools-Dashboard) | Next.js app plus a Chrome extension that brings AI usage and spend from OpenAI, Gemini, Cursor, ChatGPT and Figma onto one screen. Browser sessions are collected by the extension and synced through Upstash Redis. |
+| [**Nobel-prize**](https://github.com/DUChae/Nobel-prize) · [live](https://nobel-prize-sooty.vercel.app) | Nobel Prize archive with live Korean translation and on-demand laureate profiles, rebuilt from CRA + JavaScript to Vite + TypeScript. |
 
-<h3 align="center">📫 Contact 📫</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/Visitors-Welcome-00D2FF?style=for-the-badge" />
-  <br><br>
-  <img src="https://img.shields.io/badge/Keep%20Learning-Keep%20Growing-00d2ff?style=for-the-badge" />
-</div>
+## Writing
+
+Everything I learn ends up on [**DU.dev**](https://blog-bvb.pages.dev) — build logs on frontend, backend, AI tooling, and the troubleshooting in between. Korean and English.
+
+<p align="center">
+  <sub>Always shipping something. The log is at <a href="https://blog-bvb.pages.dev">blog-bvb.pages.dev</a>.</sub>
+</p>
