@@ -42,9 +42,9 @@ I build products end to end: the interface people touch, the API behind it, the 
 
 | Project | What it is |
 | :--- | :--- |
-| [**DU.dev**](https://github.com/DUChae/blog) · [live](https://blog-bvb.pages.dev) | Astro 5 tech blog. Posts are written in a private Obsidian vault, picked out by a `publish` flag, synced by GitHub Actions, and deployed on Cloudflare Pages. 143 posts, 14 series. |
+| [**DU.dev**](https://github.com/DUChae/blog) | Astro 5 tech blog. Posts are written in a private Obsidian vault, picked out by a `publish` flag, synced by GitHub Actions, and deployed on Cloudflare Pages. 143 posts across 14 series. [Live](https://blog-bvb.pages.dev) |
 | [**AI-Tools-Dashboard**](https://github.com/DUChae/AI-Tools-Dashboard) | Next.js app plus a Chrome extension that brings AI usage and spend from OpenAI, Gemini, Cursor, ChatGPT and Figma onto one screen. Browser sessions are collected by the extension and synced through Upstash Redis. |
-| [**Nobel-prize**](https://github.com/DUChae/Nobel-prize) · [live](https://nobel-prize-sooty.vercel.app) | Nobel Prize archive with live Korean translation and on-demand laureate profiles, rebuilt from CRA + JavaScript to Vite + TypeScript. |
+| [**Nobel-prize**](https://github.com/DUChae/Nobel-prize) | Nobel Prize archive with live Korean translation and on-demand laureate profiles, rebuilt from CRA + JavaScript to Vite + TypeScript. [Live](https://nobel-prize-sooty.vercel.app) |
 
 ## Writing
 
